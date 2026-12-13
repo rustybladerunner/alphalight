@@ -33,7 +33,7 @@ or package installation is needed. With Node.js 20 or later, run the control
 regressions before publishing:
 
 ```sh
-node --test tests/controls.test.cjs
+node --test tests/controls.test.cjs tests/taste-guard.test.cjs
 ```
 
 The tests check idle startup, explicit start, stop, Escape, tab visibility,
