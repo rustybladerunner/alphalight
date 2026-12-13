@@ -1,7 +1,8 @@
 # Public light experiment
 
 Keep playback off on page load. Preserve explicit start, stop, Escape, visibility,
-and reduced-motion behavior. Run `node --test tests/controls.test.cjs` after code
+and reduced-motion behavior. Run
+`node --test tests/controls.test.cjs tests/taste-guard.test.cjs` after code
 changes and inspect the actual page. Do not claim calibrated frequency or health
 benefits. Use clear, short sentences and consistent terms.
 

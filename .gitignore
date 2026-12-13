@@ -10,3 +10,5 @@ node_modules/
 # Ignore IDE-specific files
 .vscode/
 .idea/
+# Local-only creative references (see taste.example/README.md)
+taste/
